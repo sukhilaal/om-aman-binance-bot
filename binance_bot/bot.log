@@ -1,0 +1,25 @@
+2025-12-30 21:47:46,148 - binance_bot - INFO - Starting Market Order Script: BTC/USDT buy 0.001
+2025-12-30 21:47:46,166 - binance_bot - INFO - Using Binance Futures TESTNET
+2025-12-30 21:47:46,166 - binance_bot - INFO - [TEST MODE] Inputs validated. No order sent.
+2025-12-30 21:47:46,167 - binance_bot - INFO - Validation Successful.
+2025-12-30 21:47:47,288 - binance_bot - INFO - Starting Limit Order Script: BTC/USDT sell 0.001 @ 50000.0
+2025-12-30 21:47:47,297 - binance_bot - INFO - Using Binance Futures TESTNET
+2025-12-30 21:47:47,297 - binance_bot - INFO - [TEST MODE] Inputs validated. No order sent.
+2025-12-30 21:47:47,298 - binance_bot - INFO - Validation Successful.
+2025-12-30 21:47:48,284 - binance_bot - INFO - Starting Stop-Limit Order: BTC/USDT buy 0.001 @ 50000.0, Stop: 49000.0
+2025-12-30 21:47:48,296 - binance_bot - INFO - Using Binance Futures TESTNET
+2025-12-30 21:47:48,296 - binance_bot - INFO - [TEST MODE] Inputs validated. No order sent.
+2025-12-30 21:47:49,386 - binance_bot - INFO - Starting TWAP Strategy: BTC/USDT buy
+2025-12-30 21:47:49,386 - binance_bot - INFO - Total: 0.1 | Orders: 5 | Size/Order: 0.0200
+2025-12-30 21:47:49,387 - binance_bot - INFO - Interval: 24.00s | Total Duration: 2m
+2025-12-30 21:47:49,397 - binance_bot - INFO - Using Binance Futures TESTNET
+2025-12-30 21:47:49,397 - binance_bot - INFO - [TEST MODE] Inputs validated. Exiting.
+2025-12-30 21:47:50,369 - binance_bot - INFO - Starting Grid Strategy: BTC/USDT
+2025-12-30 21:47:50,369 - binance_bot - INFO - Range: 40000.0 - 50000.0 | Grids: 5 | Step: 2500.00
+2025-12-30 21:47:50,378 - binance_bot - INFO - Using Binance Futures TESTNET
+2025-12-30 21:47:50,379 - binance_bot - INFO - [TEST MODE] Grid calculated:
+2025-12-30 21:47:50,379 - binance_bot - INFO - Grid 1: Price 40000.00 | Qty 0.001
+2025-12-30 21:47:50,379 - binance_bot - INFO - Grid 2: Price 42500.00 | Qty 0.001
+2025-12-30 21:47:50,379 - binance_bot - INFO - Grid 3: Price 45000.00 | Qty 0.001
+2025-12-30 21:47:50,379 - binance_bot - INFO - Grid 4: Price 47500.00 | Qty 0.001
+2025-12-30 21:47:50,379 - binance_bot - INFO - Grid 5: Price 50000.00 | Qty 0.001
